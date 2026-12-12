@@ -38,8 +38,4 @@ cd KARDS-image && git lfs pull
 # 只拉某几档花费
 git lfs pull --include="1k-*.zip"
 ```
-
-## 提交历史
-
-- `0a4297a` 更新至 1745 张（旧 1646 + CallToArms 95 新卡 + 4 衍生牌；5 张旧卡改费用）
-- `cd7d0ca` 初始备份（1646 张）
+给我点star喵~
